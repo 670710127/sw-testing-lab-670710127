@@ -1,0 +1,11 @@
+TC,weight_kg,distance_km,member,expected_bath,technique
+TC01,0.2,2,none,50,EP
+TC02,0.01,2,none,ไม่รับจัดส่ง,EP\BVA
+TC03,0.2,0.5,none,ไม่่รับจัดส่ง,EP
+TC04,20.1,501,none,ไม่รับจัดส่่ง,EP
+TC05,1.2,52,VIP,127.5,EP\Dicision Table
+TC06,5.2,202,Nomal,285,EP\Dicision Table
+TC07,10.2,501,none,550,EP\Dicision Table
+TC08,0.2,2,VIP,42.5,EP\Dicision Table
+TC09,5,2,Normal,95,EP\Dicision Table\BVA
+TC10,10,52,none,250,EP\Dicision Table\BVA
